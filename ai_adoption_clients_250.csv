@@ -1,0 +1,251 @@
+client_id,industry,company_size,subscription_tier,ai_feature_usage_hours,contract_value,churn_status,onboarding_date,last_ai_usage_date
+C001,Manufacturing,Small,Pro,92.9,116000.0,Active,27-11-2025,17-02-2026
+C002,IT Services,Medium,Pro,16.7,94000.0,Active,24-10-2025,09-03-2026
+C003,Retail,Large,Basic,87.8,25000.0,Active,04-12-2024,27-02-2026
+C004,Healthcare,Small,Enterprise,20.7,145000.0,Active,13-10-2024,06-03-2026
+C005,BFSI,Small,Pro,7.9,108000.0,Active,01-05-2025,04-03-2026
+C006,BFSI,Medium,Basic,70.9,37000.0,Active,17-01-2026,16-02-2026
+C007,BFSI,Large,Enterprise,52.3,154000.0,Active,30-05-2025,26-02-2026
+C008,IT Services,Medium,Enterprise,79.9,189000.0,Active,01-05-2025,06-03-2026
+C009,Healthcare,Medium,Enterprise,27.5,138000.0,Active,30-03-2025,13-03-2026
+C010,Retail,Small,Pro,54.6,101000.0,At-Risk,03-09-2025,31-12-2025
+C011,BFSI,Medium,Pro,89.6,79000.0,At-Risk,28-01-2026,08-02-2026
+C012,IT Services,Large,Pro,73.9,116000.0,At-Risk,22-03-2025,10-02-2026
+C013,Retail,Small,Enterprise,13.0,167000.0,Churned,09-03-2025,02-09-2025
+C014,BFSI,Medium,Enterprise,51.7,185000.0,Active,13-03-2025,11-03-2026
+C015,BFSI,Large,Basic,22.8,20000.0,Active,08-01-2026,04-03-2026
+C016,BFSI,Medium,Basic,20.9,23000.0,Active,26-01-2026,12-03-2026
+C017,Manufacturing,Medium,Basic,40.4,36000.0,Active,06-04-2025,03-03-2026
+C018,Healthcare,Medium,Enterprise,91.8,188000.0,Churned,30-10-2025,05-12-2025
+C019,Manufacturing,Medium,Enterprise,18.0,202000.0,Active,09-04-2025,21-02-2026
+C020,Manufacturing,Small,Basic,58.4,32000.0,Churned,09-11-2025,16-02-2025
+C021,Healthcare,Large,Pro,80.5,109000.0,Active,04-08-2025,07-03-2026
+C022,BFSI,Large,Basic,22.2,54000.0,Churned,13-06-2025,10-05-2025
+C023,Manufacturing,Large,Enterprise,90.5,224000.0,Active,01-04-2025,15-02-2026
+C024,Manufacturing,Large,Enterprise,5.7,135000.0,Active,25-01-2025,12-03-2026
+C025,Healthcare,Medium,Enterprise,28.4,188000.0,Active,09-07-2025,05-03-2026
+C026,Retail,Medium,Pro,13.1,67000.0,Active,14-04-2025,26-02-2026
+C027,BFSI,Large,Pro,22.1,77000.0,Active,03-11-2024,01-03-2026
+C028,Healthcare,Medium,Basic,52.1,59000.0,Active,21-11-2024,05-03-2026
+C029,Healthcare,Medium,Basic,9.3,26000.0,At-Risk,20-01-2025,23-12-2025
+C030,BFSI,Large,Enterprise,33.4,190000.0,Active,09-06-2025,10-03-2026
+C031,Healthcare,Large,Enterprise,8.4,204000.0,Active,21-12-2024,20-02-2026
+C032,BFSI,Small,Enterprise,92.2,214000.0,Active,20-05-2025,04-03-2026
+C033,BFSI,Medium,Enterprise,5.2,197000.0,At-Risk,15-05-2025,18-01-2026
+C034,IT Services,Small,Pro,18.0,61000.0,Active,21-05-2025,16-02-2026
+C035,IT Services,Medium,Enterprise,71.7,169000.0,Active,09-05-2025,20-02-2026
+C036,Retail,Small,Enterprise,0.0,192000.0,Active,10-12-2025,02-03-2026
+C037,Manufacturing,Medium,Enterprise,41.9,141000.0,Active,17-11-2025,25-02-2026
+C038,BFSI,Medium,Basic,28.4,34000.0,Active,26-11-2025,28-02-2026
+C039,Retail,Small,Pro,40.4,62000.0,Active,11-11-2024,28-02-2026
+C040,Manufacturing,Medium,Basic,19.0,23000.0,Active,21-10-2024,17-02-2026
+C041,BFSI,Small,Enterprise,43.6,178000.0,At-Risk,11-11-2024,10-01-2026
+C042,Healthcare,Small,Pro,66.2,69000.0,Active,01-11-2025,21-02-2026
+C043,BFSI,Large,Basic,42.6,43000.0,Active,21-01-2025,17-02-2026
+C044,IT Services,Medium,Pro,3.6,108000.0,Active,13-01-2025,22-02-2026
+C045,Manufacturing,Small,Pro,22.6,116000.0,Churned,10-04-2025,01-10-2025
+C046,Retail,Medium,Basic,83.2,28000.0,Active,17-10-2024,26-02-2026
+C047,Manufacturing,Large,Basic,93.6,27000.0,At-Risk,28-01-2025,24-12-2025
+C048,Healthcare,Small,Pro,74.5,67000.0,Active,28-10-2025,19-02-2026
+C049,Healthcare,Medium,Pro,94.9,105000.0,Active,29-11-2025,08-03-2026
+C050,BFSI,Small,Enterprise,21.9,215000.0,Active,06-02-2025,18-02-2026
+C051,IT Services,Small,Pro,86.2,62000.0,Churned,07-02-2025,18-05-2025
+C052,Retail,Medium,Enterprise,56.9,242000.0,Active,29-11-2024,09-03-2026
+C053,IT Services,Medium,Pro,35.7,64000.0,At-Risk,17-11-2024,17-12-2025
+C054,IT Services,Medium,Pro,76.5,98000.0,Churned,29-10-2024,05-08-2025
+C055,Healthcare,Medium,Enterprise,11.3,215000.0,Active,05-01-2025,27-02-2026
+C056,IT Services,Large,Pro,19.1,121000.0,Active,10-10-2024,13-02-2026
+C057,BFSI,Medium,Basic,18.8,49000.0,Active,30-05-2025,10-03-2026
+C058,BFSI,Small,Basic,46.8,52000.0,Active,10-08-2025,22-02-2026
+C059,BFSI,Large,Enterprise,66.4,171000.0,At-Risk,18-12-2025,03-02-2026
+C060,Manufacturing,Small,Pro,9.5,117000.0,Churned,20-05-2025,21-11-2025
+C061,Manufacturing,Medium,Pro,38.1,66000.0,Active,04-07-2025,20-02-2026
+C062,Manufacturing,Small,Basic,18.2,56000.0,Active,11-07-2025,11-03-2026
+C063,Retail,Small,Basic,65.5,42000.0,At-Risk,21-04-2025,18-01-2026
+C064,Manufacturing,Large,Basic,23.2,53000.0,Active,04-06-2025,09-03-2026
+C065,Manufacturing,Large,Basic,67.8,38000.0,At-Risk,17-07-2025,06-01-2026
+C066,Healthcare,Medium,Pro,50.2,105000.0,Active,21-06-2025,21-02-2026
+C067,BFSI,Medium,Basic,63.6,41000.0,Active,17-12-2025,20-02-2026
+C068,Retail,Small,Pro,13.6,111000.0,Active,02-05-2025,06-03-2026
+C069,BFSI,Small,Enterprise,14.8,140000.0,Active,18-04-2025,07-03-2026
+C070,IT Services,Small,Basic,68.5,22000.0,Active,07-12-2025,21-02-2026
+C071,Retail,Medium,Pro,27.1,77000.0,Active,18-12-2024,04-03-2026
+C072,BFSI,Medium,Enterprise,4.0,149000.0,Active,05-11-2025,08-03-2026
+C073,BFSI,Medium,Basic,14.1,55000.0,At-Risk,18-12-2025,29-12-2025
+C074,Retail,Small,Pro,56.9,75000.0,Churned,08-09-2025,30-03-2025
+C075,Retail,Large,Enterprise,63.0,247000.0,Active,09-09-2025,14-02-2026
+C076,Retail,Medium,Enterprise,30.8,170000.0,Active,22-03-2025,17-02-2026
+C077,Retail,Medium,Basic,80.4,27000.0,Active,10-01-2026,01-03-2026
+C078,BFSI,Medium,Enterprise,56.8,225000.0,Active,08-12-2024,22-02-2026
+C079,Manufacturing,Medium,Pro,3.4,106000.0,Active,20-11-2025,25-02-2026
+C080,BFSI,Small,Basic,41.4,40000.0,Active,02-12-2025,19-02-2026
+C081,IT Services,Medium,Pro,15.4,99000.0,Active,23-12-2025,07-03-2026
+C082,Healthcare,Large,Enterprise,18.2,216000.0,Active,26-12-2024,10-03-2026
+C083,Manufacturing,Small,Pro,18.7,76000.0,Active,09-01-2025,13-02-2026
+C084,BFSI,Small,Basic,58.5,60000.0,Active,08-10-2024,28-02-2026
+C085,Manufacturing,Small,Pro,12.8,128000.0,Churned,29-08-2025,12-12-2025
+C086,Manufacturing,Small,Basic,4.9,46000.0,Active,18-04-2025,18-02-2026
+C087,Retail,Large,Basic,8.0,28000.0,Active,26-12-2024,09-03-2026
+C088,Healthcare,Medium,Basic,30.7,47000.0,Active,12-11-2024,26-02-2026
+C089,IT Services,Medium,Basic,46.2,23000.0,Active,20-10-2025,16-02-2026
+C090,Healthcare,Small,Basic,15.2,21000.0,At-Risk,17-01-2025,20-12-2025
+C091,BFSI,Medium,Basic,89.2,30000.0,Active,09-12-2025,22-02-2026
+C092,Retail,Medium,Pro,5.3,92000.0,Churned,12-11-2025,05-04-2025
+C093,Retail,Small,Basic,69.5,55000.0,Active,26-01-2026,18-02-2026
+C094,Healthcare,Medium,Basic,92.0,49000.0,Active,01-03-2025,12-03-2026
+C095,Retail,Medium,Enterprise,80.2,219000.0,At-Risk,17-10-2024,14-01-2026
+C096,Healthcare,Medium,Pro,46.6,90000.0,Active,10-02-2025,24-02-2026
+C097,Healthcare,Medium,Pro,26.6,84000.0,Active,25-02-2025,23-02-2026
+C098,Manufacturing,Small,Basic,30.3,35000.0,Active,04-07-2025,14-02-2026
+C099,BFSI,Medium,Basic,91.5,60000.0,Active,20-05-2025,14-02-2026
+C100,BFSI,Medium,Basic,6.0,22000.0,Churned,10-08-2025,13-02-2025
+C101,BFSI,Medium,Basic,23.3,55000.0,Active,19-11-2025,28-02-2026
+C102,Healthcare,Large,Basic,92.0,43000.0,Active,01-10-2025,23-02-2026
+C103,Manufacturing,Medium,Basic,41.5,38000.0,Active,16-05-2025,20-02-2026
+C104,Healthcare,Small,Basic,10.9,49000.0,Active,16-02-2025,18-02-2026
+C105,IT Services,Small,Basic,85.8,39000.0,Active,10-12-2025,01-03-2026
+C106,BFSI,Medium,Pro,81.1,121000.0,Active,03-11-2025,02-03-2026
+C107,Manufacturing,Small,Basic,41.7,56000.0,Active,29-04-2025,16-02-2026
+C108,Retail,Medium,Basic,40.7,37000.0,At-Risk,26-10-2025,06-01-2026
+C109,BFSI,Large,Pro,15.9,79000.0,Active,28-10-2024,21-02-2026
+C110,BFSI,Medium,Pro,19.5,101000.0,Active,20-11-2024,10-03-2026
+C111,Manufacturing,Medium,Basic,28.7,56000.0,Churned,16-12-2025,06-06-2025
+C112,BFSI,Medium,Enterprise,14.3,155000.0,Active,18-06-2025,23-02-2026
+C113,IT Services,Medium,Pro,69.2,104000.0,Active,18-06-2025,26-02-2026
+C114,Retail,Medium,Basic,11.0,45000.0,Active,15-09-2025,01-03-2026
+C115,Healthcare,Large,Enterprise,47.9,218000.0,Active,17-09-2025,10-03-2026
+C116,IT Services,Medium,Enterprise,53.1,146000.0,Active,08-10-2024,19-02-2026
+C117,Retail,Large,Basic,62.6,49000.0,Churned,16-08-2025,24-08-2025
+C118,BFSI,Large,Basic,19.9,56000.0,Active,15-02-2025,19-02-2026
+C119,IT Services,Small,Enterprise,18.7,152000.0,Active,07-11-2024,13-03-2026
+C120,Healthcare,Small,Pro,54.6,77000.0,At-Risk,19-01-2025,26-01-2026
+C121,Retail,Small,Basic,23.9,59000.0,Active,23-01-2026,22-02-2026
+C122,IT Services,Small,Basic,47.7,27000.0,Active,03-10-2025,25-02-2026
+C123,Manufacturing,Small,Basic,32.7,54000.0,Active,08-05-2025,15-02-2026
+C124,BFSI,Medium,Pro,1.4,94000.0,Churned,02-09-2025,08-04-2025
+C125,BFSI,Small,Pro,4.5,77000.0,Active,11-05-2025,27-02-2026
+C126,Manufacturing,Small,Basic,79.0,55000.0,Active,13-02-2025,03-03-2026
+C127,Retail,Large,Pro,7.3,91000.0,Active,13-06-2025,17-02-2026
+C128,IT Services,Small,Pro,6.6,96000.0,Active,25-09-2025,14-02-2026
+C129,BFSI,Large,Basic,27.0,34000.0,Active,13-11-2025,20-02-2026
+C130,Healthcare,Small,Basic,44.7,44000.0,Active,25-08-2025,01-03-2026
+C131,Manufacturing,Small,Pro,59.6,71000.0,At-Risk,24-12-2025,11-01-2026
+C132,BFSI,Medium,Enterprise,0.4,177000.0,Active,06-01-2026,25-02-2026
+C133,BFSI,Medium,Pro,28.5,128000.0,Active,08-12-2025,08-03-2026
+C134,Manufacturing,Large,Pro,79.9,78000.0,At-Risk,25-12-2025,09-02-2026
+C135,IT Services,Medium,Basic,0.3,46000.0,Churned,18-11-2024,20-07-2025
+C136,Manufacturing,Large,Pro,15.9,83000.0,Active,19-07-2025,26-02-2026
+C137,Healthcare,Small,Pro,9.7,114000.0,Active,17-10-2025,27-02-2026
+C138,Retail,Small,Basic,4.7,25000.0,Active,20-08-2025,15-02-2026
+C139,Manufacturing,Large,Basic,8.4,59000.0,Churned,17-12-2024,31-05-2025
+C140,IT Services,Large,Basic,54.9,38000.0,Churned,13-01-2025,29-10-2025
+C141,IT Services,Large,Basic,80.9,29000.0,Active,18-03-2025,28-02-2026
+C142,Manufacturing,Medium,Basic,33.6,23000.0,At-Risk,05-05-2025,15-12-2025
+C143,Healthcare,Medium,Basic,84.4,27000.0,Active,13-10-2025,03-03-2026
+C144,Manufacturing,Large,Basic,51.7,41000.0,Active,27-01-2025,07-03-2026
+C145,Manufacturing,Small,Basic,71.0,33000.0,Active,08-04-2025,05-03-2026
+C146,BFSI,Large,Enterprise,25.8,229000.0,At-Risk,12-06-2025,18-01-2026
+C147,Healthcare,Large,Pro,48.8,90000.0,Active,05-10-2025,26-02-2026
+C148,Healthcare,Medium,Pro,6.2,77000.0,At-Risk,23-06-2025,08-02-2026
+C149,BFSI,Large,Enterprise,30.7,204000.0,At-Risk,26-02-2025,18-12-2025
+C150,Manufacturing,Large,Pro,0.2,109000.0,At-Risk,13-03-2025,23-12-2025
+C151,IT Services,Small,Basic,5.3,27000.0,Active,17-02-2025,13-02-2026
+C152,BFSI,Large,Pro,8.0,72000.0,Active,12-09-2025,04-03-2026
+C153,BFSI,Medium,Pro,3.5,63000.0,Active,15-06-2025,24-02-2026
+C154,Healthcare,Large,Pro,18.0,112000.0,Active,09-10-2025,11-03-2026
+C155,IT Services,Small,Pro,48.8,106000.0,Active,26-06-2025,01-03-2026
+C156,BFSI,Large,Basic,9.8,39000.0,Churned,30-03-2025,30-08-2025
+C157,Retail,Medium,Basic,18.4,54000.0,Active,09-03-2025,25-02-2026
+C158,Retail,Small,Basic,52.1,52000.0,Active,16-09-2025,20-02-2026
+C159,BFSI,Large,Pro,33.3,101000.0,Active,04-11-2025,01-03-2026
+C160,Retail,Small,Pro,38.6,121000.0,Active,15-07-2025,08-03-2026
+C161,Manufacturing,Small,Basic,37.0,28000.0,Active,15-07-2025,25-02-2026
+C162,Healthcare,Large,Enterprise,60.6,143000.0,Active,15-10-2025,15-02-2026
+C163,Healthcare,Large,Pro,4.3,79000.0,Churned,14-05-2025,25-10-2025
+C164,Healthcare,Medium,Basic,50.4,22000.0,Active,11-10-2024,21-02-2026
+C165,BFSI,Medium,Basic,58.5,41000.0,Churned,10-10-2024,10-11-2025
+C166,Retail,Medium,Basic,11.8,57000.0,Churned,28-06-2025,16-02-2025
+C167,Manufacturing,Small,Basic,56.4,22000.0,Active,30-06-2025,16-02-2026
+C168,BFSI,Small,Basic,4.7,25000.0,Churned,28-11-2025,07-10-2025
+C169,BFSI,Medium,Basic,13.3,38000.0,Active,06-11-2025,13-02-2026
+C170,Healthcare,Large,Basic,2.3,57000.0,At-Risk,01-04-2025,07-01-2026
+C171,Retail,Large,Basic,6.5,33000.0,Active,31-12-2025,22-02-2026
+C172,BFSI,Large,Enterprise,20.3,191000.0,Churned,02-03-2025,27-10-2025
+C173,Healthcare,Small,Basic,35.3,22000.0,Churned,11-08-2025,02-10-2025
+C174,BFSI,Medium,Pro,35.6,70000.0,At-Risk,30-08-2025,08-02-2026
+C175,Healthcare,Small,Pro,17.0,129000.0,At-Risk,01-02-2025,08-01-2026
+C176,BFSI,Medium,Enterprise,93.9,246000.0,Active,16-01-2026,08-03-2026
+C177,Retail,Medium,Basic,9.3,20000.0,Active,22-01-2025,16-02-2026
+C178,Manufacturing,Large,Basic,1.7,58000.0,Active,05-07-2025,10-03-2026
+C179,IT Services,Medium,Enterprise,52.7,207000.0,Active,18-11-2025,07-03-2026
+C180,BFSI,Small,Enterprise,13.1,234000.0,Active,11-01-2026,07-03-2026
+C181,Manufacturing,Small,Enterprise,2.2,185000.0,Active,01-05-2025,24-02-2026
+C182,BFSI,Large,Basic,46.1,41000.0,Churned,21-03-2025,08-08-2025
+C183,IT Services,Medium,Basic,21.6,40000.0,Active,15-07-2025,18-02-2026
+C184,IT Services,Small,Pro,90.7,107000.0,At-Risk,09-12-2025,18-12-2025
+C185,Manufacturing,Small,Enterprise,33.9,147000.0,Active,23-03-2025,10-03-2026
+C186,Retail,Medium,Pro,9.6,62000.0,Churned,21-01-2025,21-02-2025
+C187,Retail,Small,Pro,8.1,82000.0,Churned,11-10-2025,16-06-2025
+C188,Healthcare,Large,Basic,21.0,48000.0,Active,09-11-2025,28-02-2026
+C189,Healthcare,Medium,Enterprise,74.3,154000.0,Active,26-01-2026,14-02-2026
+C190,BFSI,Small,Basic,37.8,47000.0,At-Risk,30-01-2025,31-12-2025
+C191,BFSI,Small,Basic,19.9,59000.0,Active,01-11-2024,14-02-2026
+C192,IT Services,Large,Pro,67.7,67000.0,Active,10-05-2025,17-02-2026
+C193,IT Services,Medium,Pro,11.5,107000.0,Active,27-01-2025,22-02-2026
+C194,Healthcare,Medium,Basic,5.0,38000.0,Active,08-11-2024,18-02-2026
+C195,Manufacturing,Large,Basic,47.8,55000.0,Active,25-06-2025,17-02-2026
+C196,Manufacturing,Large,Pro,3.5,72000.0,Active,21-05-2025,10-03-2026
+C197,Retail,Large,Basic,21.3,48000.0,Active,05-12-2025,21-02-2026
+C198,IT Services,Large,Pro,56.4,119000.0,Active,18-10-2024,18-02-2026
+C199,IT Services,Medium,Basic,23.2,58000.0,Churned,26-02-2025,31-08-2025
+C200,Retail,Small,Pro,8.7,108000.0,Active,01-11-2025,20-02-2026
+C201,Healthcare,Large,Pro,26.7,95000.0,Churned,26-02-2025,09-05-2025
+C202,BFSI,Medium,Basic,23.6,45000.0,Active,03-02-2025,07-03-2026
+C203,BFSI,Medium,Basic,25.1,55000.0,Active,27-10-2025,11-03-2026
+C204,IT Services,Large,Basic,90.8,43000.0,Active,29-07-2025,19-02-2026
+C205,Healthcare,Small,Basic,0.3,21000.0,Active,25-09-2025,14-02-2026
+C206,BFSI,Medium,Enterprise,1.3,242000.0,Active,26-05-2025,28-02-2026
+C207,BFSI,Small,Basic,52.3,48000.0,Active,12-02-2025,18-02-2026
+C208,Retail,Medium,Enterprise,88.6,211000.0,Active,28-02-2025,04-03-2026
+C209,BFSI,Small,Basic,5.1,29000.0,Active,24-05-2025,26-02-2026
+C210,BFSI,Small,Pro,70.0,106000.0,Active,12-05-2025,26-02-2026
+C211,Healthcare,Small,Enterprise,29.6,177000.0,Active,21-04-2025,20-02-2026
+C212,Retail,Medium,Pro,15.2,106000.0,Active,13-06-2025,04-03-2026
+C213,Retail,Medium,Pro,20.8,67000.0,At-Risk,25-12-2024,19-01-2026
+C214,BFSI,Medium,Pro,12.1,106000.0,Active,27-02-2025,01-03-2026
+C215,Retail,Large,Basic,20.8,60000.0,Active,23-05-2025,08-03-2026
+C216,BFSI,Medium,Enterprise,3.4,136000.0,Churned,10-09-2025,01-11-2025
+C217,Manufacturing,Small,Enterprise,28.6,247000.0,Active,22-10-2024,05-03-2026
+C218,Retail,Large,Enterprise,92.8,179000.0,Active,13-09-2025,01-03-2026
+C219,Healthcare,Small,Basic,11.4,55000.0,Churned,12-07-2025,01-05-2025
+C220,Retail,Large,Pro,51.2,115000.0,Active,26-06-2025,18-02-2026
+C221,Retail,Small,Enterprise,80.4,198000.0,Active,09-01-2026,03-03-2026
+C222,Healthcare,Large,Basic,48.6,50000.0,Active,15-06-2025,22-02-2026
+C223,BFSI,Small,Basic,90.5,55000.0,Active,29-10-2024,24-02-2026
+C224,Manufacturing,Large,Pro,9.7,88000.0,Active,01-05-2025,16-02-2026
+C225,Manufacturing,Medium,Pro,12.6,83000.0,Active,06-01-2026,03-03-2026
+C226,BFSI,Large,Enterprise,10.5,210000.0,Active,10-12-2025,17-02-2026
+C227,IT Services,Small,Basic,71.3,52000.0,Active,10-07-2025,21-02-2026
+C228,Manufacturing,Medium,Enterprise,53.1,221000.0,Churned,19-11-2024,02-06-2025
+C229,IT Services,Large,Basic,18.9,52000.0,At-Risk,03-01-2025,25-12-2025
+C230,Healthcare,Medium,Basic,59.9,37000.0,Active,06-01-2026,13-03-2026
+C231,Retail,Medium,Basic,43.5,53000.0,Active,11-11-2025,15-02-2026
+C232,Healthcare,Medium,Enterprise,87.8,144000.0,Active,27-12-2024,07-03-2026
+C233,Healthcare,Medium,Pro,14.4,98000.0,Active,13-11-2024,08-03-2026
+C234,Healthcare,Medium,Pro,83.8,60000.0,Active,04-01-2026,27-02-2026
+C235,BFSI,Medium,Basic,15.5,33000.0,Active,05-07-2025,24-02-2026
+C236,Retail,Large,Enterprise,1.5,174000.0,Churned,20-03-2025,08-07-2025
+C237,Manufacturing,Small,Basic,58.3,36000.0,Active,25-11-2025,18-02-2026
+C238,BFSI,Small,Enterprise,49.2,213000.0,Active,07-04-2025,03-03-2026
+C239,Healthcare,Large,Pro,38.2,87000.0,Active,18-09-2025,22-02-2026
+C240,BFSI,Large,Basic,4.1,38000.0,Active,02-04-2025,18-02-2026
+C241,IT Services,Medium,Pro,2.3,77000.0,At-Risk,03-10-2024,29-01-2026
+C242,IT Services,Medium,Basic,30.9,35000.0,At-Risk,09-04-2025,27-12-2025
+C243,IT Services,Small,Pro,17.4,76000.0,At-Risk,26-01-2025,06-02-2026
+C244,Manufacturing,Small,Pro,4.7,65000.0,Active,19-10-2024,21-02-2026
+C245,BFSI,Medium,Basic,1.9,44000.0,Active,23-10-2024,04-03-2026
+C246,IT Services,Medium,Enterprise,7.8,210000.0,Active,17-11-2025,16-02-2026
+C247,Manufacturing,Medium,Basic,26.9,45000.0,Active,30-10-2024,02-03-2026
+C248,IT Services,Small,Pro,22.5,92000.0,Active,22-07-2025,18-02-2026
+C249,IT Services,Large,Enterprise,61.1,176000.0,At-Risk,16-01-2025,30-01-2026
+C250,IT Services,Large,Pro,6.2,120000.0,Active,02-10-2025,17-02-2026
